@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.0.5] - 2026-12-03
+
+### Added
+
+- Support for Laravel 12 and Laravel 13 (`illuminate/cache` and `illuminate/support` `^12.0|^13.0`)
+
 ## [0.0.1] - 2023-04-07
 
 We're super excited to announce `WIP` 0.0.1!
